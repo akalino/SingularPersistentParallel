@@ -1,0 +1,40 @@
+{
+  "output": "results/compare_mv_module_stress.csv",
+  "generators": [
+    "uniform_cube",
+    "uniform_box",
+    "low_rank_plus_noise"
+  ],
+  "n_values": [100, 500],
+  "d_values": [64, 128],
+  "seed": 0,
+  "homology": {
+    "max_homology_dim": 1
+  },
+  "scale_schedule": {
+    "num_scales": 8,
+    "k_min": 4,
+    "q_min": 0.25,
+    "k_max": 8,
+    "q_max": 0.75
+  },
+  "projection": {
+    "kind": "largest_range_coordinate"
+  },
+  "cover": {
+    "width_multiplier": 4.0,
+    "target_num_pieces": 16,
+    "min_width_multiplier": 2.01,
+    "warn_if_range_over_epsilon_below": 4.0,
+    "fail_if_num_pieces_below": null
+  },
+  "runtime": {
+    "mv_local_runner": "process",
+    "mv_local_workers": 6,
+    "run_old_mv_betti_curve": false,
+    "old_mv_runner": "serial",
+    "old_mv_workers": null,
+    "run_direct_max_n": 0
+  },
+  "generator_kwargs": {}
+}

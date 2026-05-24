@@ -1,0 +1,19 @@
+{
+  "output": "results/compare_mv_module_high_dim_cube.csv",
+  "generators": ["uniform_cube"],
+  "n_values": [100, 500],
+  "d_values": [64, 128],
+  "scale_schedule": {
+    "num_scales": 8,
+    "k_min": 4,
+    "q_min": 0.25,
+    "k_max": 4,
+    "q_max": 0.75
+  },
+  "cover": {
+    "target_num_pieces": 16,
+    "min_width_multiplier": 2.01,
+    "warn_if_range_over_epsilon_below": 4.0,
+    "fail_if_num_pieces_below": null
+  }
+}

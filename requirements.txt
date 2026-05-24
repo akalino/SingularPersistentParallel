@@ -1,0 +1,15 @@
+# Core numerical stack
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+
+# Persistent homology / removed Galois finite-field algebra
+gudhi>=3.7
+
+# Experiment runners and diagnostics
+pandas>=1.5
+tqdm>=4.64
+psutil>=5.9
+
+# Optional: only needed for plotting analysis scripts
+matplotlib>=3.6

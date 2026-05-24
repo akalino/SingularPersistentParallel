@@ -1,0 +1,30 @@
+{
+  "output": "results/compare_mv_module_low_rank.csv",
+  "generators": ["low_rank_plus_noise"],
+  "n_values": [100, 500],
+  "d_values": [64, 128],
+  "scale_schedule": {
+    "num_scales": 8,
+    "k_min": 2,
+    "q_min": 0.25,
+    "k_max": 4,
+    "q_max": 0.5
+  },
+  "projection": {
+    "kind": "pca"
+  },
+  "cover": {
+    "target_num_pieces": 4,
+    "min_width_multiplier": 2.01,
+    "warn_if_range_over_epsilon_below": 1.25,
+    "fail_if_num_pieces_below": null
+  },
+  "runtime": {
+    "mv_local_runner": "process",
+    "mv_local_workers": 6,
+    "run_old_mv_betti_curve": false,
+    "old_mv_runner": "serial",
+    "old_mv_workers": null,
+    "run_direct_max_n": 0
+  }
+}
